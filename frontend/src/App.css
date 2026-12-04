@@ -1,0 +1,11 @@
+.lounge-card {
+  background-color: #141414;
+  border: 1px solid #232323;
+}
+
+.gold-ring:focus {
+  outline: none;
+  border-color: #c9a867;
+  box-shadow: 0 0 0 1px rgba(201, 168, 103, 0.35);
+}
+

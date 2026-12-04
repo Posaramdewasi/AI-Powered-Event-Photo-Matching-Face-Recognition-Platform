@@ -1,0 +1,27 @@
+{
+  "name": "selfound-backend",
+  "version": "1.0.0",
+  "description": "Selfound Node.js / Express 5 REST API backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "archiver": "^7.0.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "googleapis": "^148.0.0",
+    "helmet": "^8.1.0",
+    "multer": "^2.0.0",
+    "node-cron": "^3.0.3",
+    "razorpay": "^2.9.6"
+  }
+}

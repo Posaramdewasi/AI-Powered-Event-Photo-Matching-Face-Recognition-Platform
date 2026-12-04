@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Python virtual environments & cache
+venv/
+.venv/
+ml-worker/venv/
+ml-worker/.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Build outputs
+dist/
+build/
+frontend/dist/
+.vite/
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.local
+.env.*.local
+frontend/.env
+backend/.env
+ml-worker/.env
+service-account.json
+service-account*.json
+*.pem
+*.key
+
+# InsightFace cached models
+ml-worker/.insightface/
+.insightface/
+
+# Logs & OS files
+logs/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
